@@ -4,7 +4,12 @@ import { useNavigate, useLocation, Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { Lock, Eye, EyeOff, ArrowRight, ArrowLeft, ShieldCheck, AlertCircle, Clock } from "lucide-react";
 
-const API_BASE = process.env.REACT_APP_API_URL || "http://localhost:5000";
+const API_BASE = (
+  process.env.REACT_APP_API_URL ||
+  (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1"
+    ? "http://localhost:5000"
+    : "https://portfolio-server-x28t.onrender.com")
+).replace(/\/+$/, "");
 
 const PersonalLogin = () => {
   const [password, setPassword] = useState("");
@@ -71,7 +76,9 @@ const PersonalLogin = () => {
       sessionStorage.setItem("vault_expires_at", String(exp));
       navigate("/personal-detail", { replace: true });
     } catch {
-      setError("Unable to reach authentication server. Make sure the backend server is running on port 5000.");
+      setError(
+        "Unable to reach authentication server. If deployed on Render free tier, wait 20–30 seconds for the server to wake up and try again."
+      );
       setLoading(false);
     }
   };
