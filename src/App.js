@@ -5,6 +5,8 @@ import Home from "./pages/home";
 import Resume from "./pages/resume";
 import Certificate from "./pages/certificate";
 import Project from "./pages/project";
+import PersonalLogin from "./pages/PersonalLogin";
+import PersonalDetail from "./pages/PersonalDetail";
 
 // ScrollToTop component ensures navigation resets window scroll
 function ScrollToTop() {
@@ -31,6 +33,8 @@ function App() {
           <Route path="/resume" element={<Resume />} />
           <Route path="/certificates" element={<Certificate />} />
           <Route path="/projects" element={<Project />} />
+          <Route path="/personal-login" element={<PersonalLogin />} />
+          <Route path="/personal-detail" element={<PersonalDetail />} />
           <Route path="*" element={<Navigate to="/home" replace />} />
         </Routes>
       </div>

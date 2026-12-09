@@ -10,7 +10,8 @@ import {
   Copy, 
   Check, 
   ArrowUpRight, 
-  MapPin 
+  MapPin,
+  Lock
 } from "lucide-react";
 import { personalInfo } from "../data/portfolioData";
 
@@ -31,7 +32,8 @@ const Footer = () => {
     { name: "Home", path: "/home" },
     { name: "Projects", path: "/projects" },
     { name: "Certificates", path: "/certificates" },
-    { name: "Resume", path: "/resume" }
+    { name: "Resume", path: "/resume" },
+    { name: "Personal Details", path: "/personal-login", isPrivate: true }
   ];
 
   const socialLinks = [
@@ -130,9 +132,10 @@ const Footer = () => {
                 <li key={item.path}>
                   <Link
                     to={item.path}
-                    className="text-[#0D0D0C]/65 hover:text-[#0D0D0C] transition-colors inline-block"
+                    className="text-[#0D0D0C]/65 hover:text-[#0D0D0C] transition-colors inline-flex items-center gap-1.5"
                   >
-                    {item.name}
+                    <span>{item.name}</span>
+                    {item.isPrivate && <Lock className="w-3 h-3 text-[#F2772F]" />}
                   </Link>
                 </li>
               ))}
