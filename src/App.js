@@ -23,7 +23,7 @@ function App() {
   return (
     <Router>
       <ScrollToTop />
-      <div className="App min-h-screen bg-[#FBF6EF] text-[#0D0D0C] font-interTight">
+      <div className="App min-h-screen bg-[#F4F2EE] text-[#191919] font-interTight">
         <Routes>
           {/* Redirect root (/) to home */}
           <Route path="/" element={<Navigate to="/home" replace />} />

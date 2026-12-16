@@ -8,7 +8,7 @@ describe('Portfolio Core Data Integrity', () => {
   });
 
   test('industryProjects catalog contains real-world commercial deliverables', () => {
-    expect(industryProjects.length).toBe(5);
+    expect(industryProjects.length).toBe(10);
     industryProjects.forEach((proj) => {
       expect(proj.title).toBeTruthy();
       expect(proj.liveUrl).toMatch(/^https?:\/\//);

@@ -2,12 +2,32 @@
 
 export const personalInfo = {
   name: "Ashmeet Singh",
-  title: "Full-Stack Software Engineer & MERN Specialist",
-  tagline: "Architecting scalable web applications with high-performance code and luxury design aesthetics.",
-  bio: "Passionate Full-Stack Developer with hands-on experience building modern, responsive, and secure web applications. Specializing in the MERN stack, cloud technologies, RESTful architectures, and intuitive UI/UX design. Driven by problem-solving and delivering measurable business impact.",
+  fullName: "Ashmeet Singh Renu",
+  pronouns: "He/Him",
+  title: "Software Developer at Digital Buddies | Full-Stack Developer (MERN)",
+  headline: "Software Developer at Digital Buddies | Full-Stack Developer (MERN & TypeScript) | MCA (AI & ML) | D.Y. Patil University",
+  tagline: "Architecting scalable web applications with clean full-stack architecture and modern user experiences.",
+  bio: "Full-Stack Software Engineer pursuing a Master of Computer Applications (AI & ML) at D.Y. Patil University, Pune, with international academic mobility experience at INTI International University, Malaysia. Currently contributing as a Software Developer at Digital Buddies while delivering 10+ live production client platforms across healthcare, Dubai & Nagpur real estate, industrial modular manufacturing, UK cultural heritage, e-commerce, hospitality, wildlife tourism, and F&B.",
+  aboutParagraphs: [
+    "I'm a Full-Stack Software Engineer specializing in React.js, TypeScript, Node.js, Express.js, MongoDB, PostgreSQL, and Tailwind CSS — focused on turning real business requirements into fast, scalable, and user-centric digital products.",
+    "Currently working as a Software Developer at Digital Buddies, following hands-on engineering internships at Zidio Development and Labmentix. Across agency delivery and freelance engineering, I have designed, built, and shipped 10+ live production client platforms (including PhysioPrime healthcare booking, CRESTSHORE Dubai real estate, Zameen Par Nagpur PropTech, Modu Pro industrial solutions, BVG Tradition Forward UK, and Razorpay e-commerce checkouts) alongside 30+ full-stack builds.",
+    "Pursuing my Master of Computer Applications (MCA — AI & ML, 8.29 CGPA) at D.Y. Patil University, Pune, enriched by an International Mobility Program at INTI International University, Malaysia, where cross-cultural collaboration sharpened my system design, research methodology, and communication."
+  ],
   email: "ashmeetsingh022@gmail.com",
-  location: "Pune / Nagpur, India",
-  availability: "Open to High-Impact Opportunities",
+  phone: "+91-7083583127",
+  location: "Pune & Nagpur, Maharashtra, India",
+  availability: "Open to Full-Time Roles & High-Impact Opportunities",
+  openToWorkRoles: [
+    "Full-Stack Developer",
+    "MERN Stack Engineer",
+    "Frontend Developer (React / TypeScript)",
+    "Software Engineer"
+  ],
+  openToWorkLocations: "Pune · Nagpur · Remote · Hybrid · Global",
+  connections: "500+",
+  followers: "625",
+  portfolioDomain: "portfolio-xi-nine-42.vercel.app",
+  topSkills: ["React.js", "Node.js", "TypeScript", "MongoDB", "Express.js", "Tailwind CSS", "REST APIs"],
   socials: {
     github: "https://github.com/ASHMEETSINGHRENU",
     linkedin: "https://www.linkedin.com/in/ashmeet-singh-renu-9a2a36275/",
@@ -16,10 +36,10 @@ export const personalInfo = {
   },
   resumePdf: "/Resume.pdf",
   stats: [
-    { label: "Commercial Client Deployments", value: "5+", icon: "Globe" },
-    { label: "Production & Academic Projects", value: "30+", icon: "Briefcase" },
-    { label: "Verified Certifications", value: "16+", icon: "Award" },
-    { label: "Technologies & Frameworks", value: "30+", icon: "Cpu" }
+    { label: "Live Production Platforms", value: "10+", sublabel: "Commercial & client deployments", icon: "Globe" },
+    { label: "Projects Delivered", value: "30+", sublabel: "Full-stack & academic builds", icon: "Briefcase" },
+    { label: "Verified Credentials", value: "16+", sublabel: "Forage, Udemy & industry", icon: "Award" },
+    { label: "MCA (AI & ML) CGPA", value: "8.29", sublabel: "D.Y. Patil Univ. & INTI Malaysia", icon: "GraduationCap" }
   ]
 };
 
@@ -129,8 +149,128 @@ export const skillCategories = [
   }
 ];
 
-// Real-World Commercial Client Projects
+// Real-World Commercial & Production Client Projects
 export const industryProjects = [
+  {
+    id: "ind-6",
+    title: "PhysioPrime — Book Physiotherapist at Home",
+    tagline: "On-Demand At-Home Physiotherapy & Healthcare Booking Platform",
+    client: "PhysioPrime",
+    industry: "Healthcare & Telehealth",
+    projectType: "Full-Stack Web Application",
+    image: require("../assets/real world project/physioprime.png"),
+    summary: "Full-stack at-home physiotherapy platform enabling patients to discover verified physiotherapists, schedule and reschedule home sessions, and complete secure Razorpay payments with dedicated patient, doctor, and admin workflows.",
+    description: "PhysioPrime is a production-grade healthcare booking platform engineered with React, TypeScript, Node.js, Express, and PostgreSQL. It streamlines home physiotherapy discovery and appointment booking through Supabase authentication, role-based access control for patients, doctors, and administrators, verified Razorpay payments, reviews, notifications, blogs, and automated payout management.",
+    features: [
+      "At-home physiotherapist discovery & instant appointment booking",
+      "Supabase authentication & role-based access control (Patient, Doctor, Admin)",
+      "Appointment scheduling, rescheduling & session management flows",
+      "Secure Razorpay payment verification & practitioner payout workflows",
+      "Verified practitioner profiles, patient reviews, notifications & blog hub"
+    ],
+    tech: ["React.js", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Express.js", "PostgreSQL", "Razorpay"],
+    liveUrl: "https://www.physio-prime.in/",
+    category: "Commercial Client Work",
+    badge: "Live Production App",
+    isCommercial: true,
+    year: "2026"
+  },
+  {
+    id: "ind-7",
+    title: "CRESTSHORE — Dubai Real Estate Platform",
+    tagline: "Luxury Dubai Property Marketplace for Brokers, Buyers & Investors",
+    client: "CRESTSHORE",
+    industry: "Luxury Real Estate (Dubai)",
+    projectType: "Full-Stack Real Estate Platform",
+    image: require("../assets/real world project/rstate dubai.png"),
+    summary: "Full-stack Dubai real estate platform built for brokers and clients to buy, sell, and manage residential and investment properties across Dubai with dedicated public, broker, and admin portals.",
+    description: "CRESTSHORE is a multi-application Dubai real estate ecosystem engineered inside an npm workspaces monorepo with React, TypeScript, Node.js, Express, and MongoDB. It supports curated property discovery for buyers and investors alongside dedicated broker and admin dashboards for lead management, property moderation, viewing coordination, commission tracking, and Dubai market insights.",
+    features: [
+      "Dedicated public property storefront, broker portal & admin workspace",
+      "JWT authentication & role-based access control across user tiers",
+      "Buy, sell & luxury listing discovery with advanced property filtering",
+      "Lead pipeline management, viewing schedules & client coordination",
+      "Property moderation, commission tracking & Dubai market insights"
+    ],
+    tech: ["React.js", "TypeScript", "Node.js", "Express.js", "MongoDB", "JWT Auth", "Tailwind CSS"],
+    liveUrl: "https://n-k-web.vercel.app/",
+    category: "Commercial Client Work",
+    badge: "Live Production App",
+    isCommercial: true,
+    year: "2026"
+  },
+  {
+    id: "ind-8",
+    title: "Modu Pro — Woodworking & Modular Solutions",
+    tagline: "Complete Solutions for Woodworking & Modular Furniture Industries",
+    client: "Modu Pro Innovation",
+    industry: "Industrial & Modular Manufacturing",
+    projectType: "Commercial Website Design & Development",
+    image: require("../assets/real world project/Modu pro.png"),
+    summary: "Designed and developed a modern B2B industrial web platform for Modu Pro Innovation, delivering complete machinery, tooling, and turnkey manufacturing solutions for woodworking and modular industries.",
+    description: "Modu Pro Innovation needed an authoritative, conversion-focused commercial storefront to present its industrial woodworking and modular manufacturing solutions to factory owners and enterprise buyers. The website organizes complex machinery catalogs, technical specifications, turnkey factory setup services, and direct B2B consultation inquiries into a fast, responsive web experience.",
+    features: [
+      "Structured B2B product & machinery showcase for modular manufacturing",
+      "Turnkey woodworking industry workflow & solution highlights",
+      "Direct enterprise consultation & quotation inquiry pipeline",
+      "Clean, responsive industrial brand UI optimized for desktop & mobile",
+      "Fast asset delivery and structured SEO-ready commercial architecture"
+    ],
+    tech: ["React.js", "Tailwind CSS", "JavaScript", "Responsive Design", "B2B Lead Capture"],
+    liveUrl: "https://moduproinnovation.com/",
+    category: "Commercial Client Work",
+    badge: "Live Industry Brand",
+    isCommercial: true,
+    year: "2025 - 2026"
+  },
+  {
+    id: "ind-9",
+    title: "Zameen Par — Nagpur Verified Real Estate",
+    tagline: "Verified Residential Flats, Commercial Spaces & Classified Plots Across Nagpur",
+    client: "Zameen Par",
+    industry: "Real Estate & PropTech",
+    projectType: "Full-Stack Real Estate Platform",
+    image: require("../assets/real world project/zameen par.png"),
+    summary: "Explore verified residential flats, commercial spaces, and classified plots across Nagpur on the Zameen Par platform — backed by mandatory 7-day compliance verification and direct advisory.",
+    description: "Zameen Par is a trust-first Nagpur real estate discovery platform connecting property seekers with verified residential flats, commercial spaces, and classified land plots. Engineered around transparency, every listing integrates mandatory 7-day compliance verification, locality-based search, and direct advisory workflows to eliminate brokerage friction.",
+    features: [
+      "Verified listings across residential flats, commercial spaces & classified plots",
+      "Mandatory 7-day compliance verification workflow for listing authenticity",
+      "Nagpur locality-based property discovery & structured filtering",
+      "Direct advisory inquiry pipeline connecting buyers with property advisors",
+      "Mobile-first responsive layout aligned with the Zameen Par mobile experience"
+    ],
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "REST APIs"],
+    liveUrl: "https://nagpur-real-estate-platform-2.onrender.com/",
+    category: "Commercial Client Work",
+    badge: "Live Production App",
+    isCommercial: true,
+    year: "2026"
+  },
+  {
+    id: "ind-10",
+    title: "BVG Tradition Forward — Indian Choral Heritage (UK)",
+    tagline: "Sacred Indian Choral & Classical Heritage Across the United Kingdom",
+    client: "BVG Tradition Forward",
+    industry: "Arts, Culture & Heritage (UK)",
+    projectType: "Website Design & Development",
+    image: require("../assets/real world project/BVG.png"),
+    summary: "Preserving sacred Indian choral and classical heritage across the UK through majestic harmony, orchestral fusion, and welcoming community stages.",
+    description: "BVG Tradition Forward is a culturally rich international web presence built for a UK-based Indian choral and classical music collective. Designed with refined editorial typography and fluid motion, the site celebrates orchestral fusion performances, sacred choral repertoire, upcoming community concerts, and welcoming pathways for singers and audiences across the UK.",
+    features: [
+      "Editorial cultural storytelling celebrating Indian choral & orchestral fusion",
+      "Performance showcase, community stage highlights & event visibility",
+      "Welcoming community participation & audience inquiry pathways",
+      "Fluid animations and responsive design tailored for UK & global visitors",
+      "High-performance static/SPA deployment on Vercel"
+    ],
+    tech: ["React.js", "Tailwind CSS", "Framer Motion", "Responsive Design", "Vercel"],
+    liveUrl: "https://bvg-web.vercel.app/",
+    category: "Commercial Client Work",
+    badge: "Live UK Cultural Brand",
+    isCommercial: true,
+    year: "2026"
+  },
   {
     id: "ind-1",
     title: "Pohewala — Food & Franchise Website",
@@ -386,70 +526,101 @@ export const projects = [
 
 export const educationHistory = [
   {
-    title: "Master of Computer Applications (MCA)",
-    institution: "D Y Patil University",
-    location: "Pune, India",
-    period: "2025 – Present",
-    status: "In Progress",
-    badge: "Current Master's",
-    accent: "from-purple-500 to-indigo-500",
+    title: "Master of Computer Applications (MCA) — AI & Machine Learning",
+    institution: "D.Y. Patil University, Pune",
+    shortCode: "DYP",
+    location: "Pune, Maharashtra, India",
+    period: "2024 – 2026",
+    status: "Graduating 2026",
+    badge: "8.29 CGPA · 80%",
+    accent: "from-[#0A66C2] to-[#004182]",
+    skills: ["Artificial Intelligence", "Machine Learning", "Cloud Architecture", "Full-Stack Systems"],
     highlights: [
-      "Focusing on Advanced Software Engineering, Cloud Architecture, and Distributed Systems",
-      "Building production-grade full-stack systems and exploring cutting-edge AI integrations",
-      "Collaborative research and development in scalable computing environments"
+      "Specializing in Artificial Intelligence, Machine Learning, Distributed Systems, and Software Engineering",
+      "Architected full-stack MERN and TypeScript production platforms alongside research coursework",
+      "Maintained 8.29 CGPA (80%) across graduate core computing modules"
     ]
   },
   {
-    title: "Master Mobility Exchange Program",
+    title: "MCA — Information Technology (International Mobility Program)",
     institution: "INTI International University",
-    location: "Nilai, Malaysia",
-    period: "2025",
+    shortCode: "INTI",
+    location: "Nilai / Kuala Lumpur, Malaysia",
+    period: "Aug 2025 – Jan 2026",
     status: "Completed",
     badge: "International Exchange",
-    accent: "from-emerald-500 to-teal-500",
+    accent: "from-[#057642] to-[#045B32]",
+    skills: ["Big Data Analytics", "Machine Learning", "International Collaboration"],
     highlights: [
-      "Selected for prestigious global academic mobility program",
-      "Cross-cultural collaboration on international computing frameworks and software standards",
-      "Broadened global perspectives on technology ecosystems and modern product engineering"
+      "Selected for international academic mobility semester in Malaysia",
+      "Collaborated across multicultural student teams on applied computing research & Big Data Analytics",
+      "Gained global exposure to modern engineering workflows and international tech ecosystems"
     ]
   },
   {
-    title: "Bachelor of Computer Applications (BCA)",
-    institution: "GH Raisoni College of Commerce, Science & Technology",
-    location: "Nagpur, India",
-    period: "2021 – 2024",
+    title: "Bachelor of Computer Applications (BCA) — Information Technology",
+    institution: "G.H. Raisoni College of Commerce, Science & Technology",
+    shortCode: "GHR",
+    location: "Nagpur, Maharashtra, India",
+    period: "Jul 2021 – Jun 2024",
     status: "Graduated with Distinction",
-    badge: "GPA: 8.0 / 10.0",
-    accent: "from-blue-500 to-cyan-500",
+    badge: "8.30 CGPA · 81%",
+    accent: "from-slate-700 to-slate-900",
+    skills: ["Data Structures", "Core Java", "DBMS", "Web Technologies"],
     highlights: [
-      "Deep foundation in Data Structures, Algorithms, DBMS, Java, and Web Technologies",
-      "Led multiple academic capstone software projects and team coding hackathons",
-      "Awarded top academic standing across core computing subjects"
-    ]
-  },
-  {
-    title: "Higher Secondary Certificate (HSC - 12th)",
-    institution: "Dr. Madhukarrao Wasnik PWS College",
-    location: "Nagpur, India",
-    period: "2020 – 2021",
-    status: "Completed",
-    badge: "GPA: 6.7 / 10.0",
-    accent: "from-amber-500 to-orange-500",
-    highlights: [
-      "Specialized in Science Stream with Mathematics, Physics, and Computer Science",
-      "Formed strong analytical problem-solving and algorithmic foundation"
+      "Strong core foundation in Data Structures, Algorithms, DBMS, Core Java, and Full-Stack Web Development",
+      "Led academic capstone software engineering projects and coding hackathons",
+      "Graduated with 8.30 CGPA (81%) under RTMNU"
     ]
   }
 ];
 
 export const experienceHistory = [
   {
+    role: "Software Developer",
+    company: "Digital Buddies Agency & Institute",
+    shortCode: "DB",
+    location: "Nagpur, Maharashtra, India · On-site",
+    period: "May 2026 – Present",
+    duration: "Current",
+    isCurrent: true,
+    type: "Full-time",
+    description: "Designing, developing, and deploying responsive web application features and commercial client sites using React.js, Tailwind CSS, JavaScript (ES6+), and RESTful APIs in an agile engineering team.",
+    skills: ["React.js", "Tailwind CSS", "JavaScript (ES6+)", "REST APIs", "Software Design", "Agile"],
+    achievements: [
+      "Built and deployed responsive production web application features using React.js, Tailwind CSS, and JavaScript (ES6+), resolving cross-browser UI bugs reported during QA",
+      "Integrated internal and third-party RESTful APIs to solve real-time data rendering bottlenecks and delivered progress updates in daily Agile stand-ups",
+      "Collaborated with cross-functional teams to analyze client business requirements and translate briefs into shippable, high-converting interfaces"
+    ]
+  },
+  {
+    role: "Web Developer Intern",
+    company: "Zidio Development",
+    shortCode: "ZD",
+    location: "Remote",
+    period: "May 2026 – Oct 2026",
+    duration: "6 mos",
+    isCurrent: false,
+    type: "Internship",
+    description: "Engineered full-stack web features, modular front-end architectures, and optimized database queries across collaborative production sprints.",
+    skills: ["Full-Stack Development", "Front-End Development", "Database Optimization", "Node.js"],
+    achievements: [
+      "Developed modular React components and responsive views following clean component architecture standards",
+      "Collaborated on backend REST API design and MongoDB query optimization to reduce response latency",
+      "Participated in code reviews, Git feature-branch workflows, and iterative sprint deliveries"
+    ]
+  },
+  {
     role: "Full-Stack Web Developer Intern",
     company: "Labmentix Solutions",
-    location: "Remote / Hybrid",
-    period: "2024",
-    type: "Professional Internship",
-    description: "Developed real-world full-stack web applications, architecting responsive frontend interfaces, writing robust REST APIs in Node.js, and integrating MongoDB databases.",
+    shortCode: "LX",
+    location: "Remote",
+    period: "Jun 2025 – Nov 2025",
+    duration: "6 mos",
+    isCurrent: false,
+    type: "Internship",
+    description: "Built end-to-end MERN stack web applications featuring responsive UI interfaces, Node.js/Express REST APIs, JWT authentication, and MongoDB persistence.",
+    skills: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT Authentication"],
     documents: [
       {
         title: "Official Offer Letter",
@@ -457,15 +628,15 @@ export const experienceHistory = [
         pdf: "/Offer_L.pdf"
       },
       {
-        title: "Internship Certificate of Completion",
+        title: "Internship Completion Certificate",
         image: require("../photos/labmentix_Certificate.png"),
         pdf: "/labmentix.pdf"
       }
     ],
     achievements: [
-      "Architected clean, responsive UI components using React and Tailwind CSS",
-      "Integrated secure authentication tokens and custom RESTful API endpoints",
-      "Gained hands-on expertise in agile sprints, team code reviews, and Git version control workflows"
+      "Architected clean, responsive UI components using React.js and Tailwind CSS",
+      "Implemented secure JWT authentication flows and custom RESTful API endpoints",
+      "Completed 6-month structured engineering delivery verified with formal offer and completion credentials"
     ]
   }
 ];

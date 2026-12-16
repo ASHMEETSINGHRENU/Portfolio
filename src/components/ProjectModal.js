@@ -36,22 +36,22 @@ const ProjectModal = ({ project, onClose }) => {
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.95, y: 20 }}
           transition={{ type: "spring", stiffness: 300, damping: 25 }}
-          className="relative w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-[#FBF6EF] border border-[#0D0D0C]/15 rounded-3xl shadow-2xl z-10 text-[#0D0D0C] flex flex-col"
+          className="relative w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-white border border-[#191919]/12 rounded-2xl shadow-2xl z-10 text-[#191919] flex flex-col"
         >
           {/* Header Bar */}
-          <div className="sticky top-0 z-20 flex items-center justify-between px-6 py-4 bg-[#F4F2ED]/95 backdrop-blur-xl border-b border-[#0D0D0C]/10">
+          <div className="sticky top-0 z-20 flex items-center justify-between px-6 py-4 bg-white/95 backdrop-blur-xl border-b border-[#191919]/10">
             <div className="flex items-center gap-2">
-              <span className="px-3 py-1 text-xs font-medium rounded-full bg-[#F8DCC7]/50 text-[#F2772F] border border-[#F2772F]/20 flex items-center gap-1.5">
+              <span className="px-3 py-1 text-xs font-semibold rounded-full bg-[#EDF3F8] text-[#0A66C2] border border-[#0A66C2]/20 flex items-center gap-1.5">
                 <Sparkles className="w-3 h-3" />
                 {project.category}
               </span>
-              <span className="text-xs text-[#0D0D0C]/55 flex items-center gap-1">
+              <span className="text-xs text-[#5E5E5E] flex items-center gap-1">
                 <Calendar className="w-3.5 h-3.5" /> {project.year}
               </span>
             </div>
             <button
               onClick={onClose}
-              className="p-2 rounded-full text-[#0D0D0C]/60 hover:text-[#0D0D0C] hover:bg-[#0D0D0C]/05 transition-colors"
+              className="p-2 rounded-full text-[#5E5E5E] hover:text-[#191919] hover:bg-[#F4F2EE] transition-colors"
               aria-label="Close modal"
             >
               <X className="w-5 h-5" />
@@ -61,21 +61,21 @@ const ProjectModal = ({ project, onClose }) => {
           {/* Modal Body */}
           <div className="p-6 md:p-8 space-y-6">
             {/* Project Image */}
-            <div className="relative rounded-2xl overflow-hidden border border-[#0D0D0C]/10 bg-[#F4F2ED] aspect-video max-h-[380px]">
+            <div className="relative rounded-xl overflow-hidden border border-[#191919]/10 bg-[#F4F2EE] aspect-video max-h-[380px]">
               <img
                 src={project.image}
                 alt={project.title}
                 className="w-full h-full object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0D0D0C]/20 via-transparent to-transparent opacity-60" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#191919]/20 via-transparent to-transparent opacity-60" />
             </div>
 
             {/* Title & Tagline */}
             <div>
-              <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-[#0D0D0C] mb-2">
+              <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-[#191919] mb-1.5">
                 {project.title}
               </h2>
-              <p className="text-[#F2772F] font-medium text-sm md:text-base">
+              <p className="text-[#0A66C2] font-semibold text-sm md:text-base">
                 {project.tagline}
               </p>
 
@@ -83,18 +83,18 @@ const ProjectModal = ({ project, onClose }) => {
               {(project.industry || project.client) && (
                 <div className="flex flex-wrap gap-2 pt-3">
                   {project.industry && (
-                    <span className="px-3 py-1 text-xs font-medium rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-500/20 flex items-center gap-1.5">
-                      <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                    <span className="px-3 py-1 text-xs font-semibold rounded-full bg-[#E6F4EA] text-[#057642] border border-[#057642]/20 flex items-center gap-1.5">
+                      <span className="w-2 h-2 rounded-full bg-[#057642]" />
                       Industry: {project.industry}
                     </span>
                   )}
                   {project.client && (
-                    <span className="px-3 py-1 text-xs font-medium rounded-lg bg-[#F4F2ED] text-[#0D0D0C]/75 border border-[#0D0D0C]/10">
+                    <span className="px-3 py-1 text-xs font-medium rounded-full bg-[#F4F2EE] text-[#191919]/80 border border-[#191919]/10">
                       Client: {project.client}
                     </span>
                   )}
                   {project.projectType && (
-                    <span className="px-3 py-1 text-xs font-medium rounded-lg bg-[#F8DCC7]/50 text-[#F2772F] border border-[#F2772F]/20">
+                    <span className="px-3 py-1 text-xs font-semibold rounded-full bg-[#EDF3F8] text-[#0A66C2] border border-[#0A66C2]/20">
                       {project.projectType}
                     </span>
                   )}
@@ -103,11 +103,11 @@ const ProjectModal = ({ project, onClose }) => {
             </div>
 
             {/* In-depth Description */}
-            <div className="bg-white border border-[#0D0D0C]/08 rounded-2xl p-5 md:p-6 shadow-sm">
-              <h3 className="text-xs font-semibold uppercase tracking-wider text-[#0D0D0C]/50 mb-2 flex items-center gap-2">
-                <Layers className="w-4 h-4 text-[#F2772F]" /> System Architecture & Overview
+            <div className="bg-[#F8F7F4] border border-[#191919]/08 rounded-xl p-5 md:p-6">
+              <h3 className="text-xs font-bold uppercase tracking-wider text-[#5E5E5E] mb-2 flex items-center gap-2">
+                <Layers className="w-4 h-4 text-[#0A66C2]" /> System Architecture &amp; Overview
               </h3>
-              <p className="text-[#0D0D0C]/70 text-sm md:text-base leading-relaxed">
+              <p className="text-[#191919]/80 text-sm md:text-base leading-relaxed">
                 {project.description}
               </p>
             </div>
@@ -115,17 +115,17 @@ const ProjectModal = ({ project, onClose }) => {
             {/* Key Features */}
             {project.features && (
               <div className="space-y-3">
-                <h3 className="text-xs font-semibold uppercase tracking-wider text-[#0D0D0C]/50">
-                  Key Capabilities & Deliverables
+                <h3 className="text-xs font-bold uppercase tracking-wider text-[#5E5E5E]">
+                  Key Capabilities &amp; Deliverables
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   {project.features.map((feat, idx) => (
                     <div
                       key={idx}
-                      className="flex items-start gap-3 p-3.5 rounded-xl bg-white border border-[#0D0D0C]/08 shadow-sm"
+                      className="flex items-start gap-3 p-3.5 rounded-xl bg-white border border-[#191919]/10"
                     >
-                      <CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" />
-                      <span className="text-xs md:text-sm text-[#0D0D0C]/70">{feat}</span>
+                      <CheckCircle2 className="w-4 h-4 text-[#057642] mt-0.5 shrink-0" />
+                      <span className="text-xs md:text-sm text-[#191919]/80">{feat}</span>
                     </div>
                   ))}
                 </div>
@@ -134,14 +134,14 @@ const ProjectModal = ({ project, onClose }) => {
 
             {/* Tech Stack Badges */}
             <div className="space-y-2">
-              <h3 className="text-xs font-semibold uppercase tracking-wider text-[#0D0D0C]/50">
+              <h3 className="text-xs font-bold uppercase tracking-wider text-[#5E5E5E]">
                 Technologies Used
               </h3>
               <div className="flex flex-wrap gap-2">
                 {project.tech.map((t, idx) => (
                   <span
                     key={idx}
-                    className="px-3 py-1.5 text-xs font-medium rounded-lg bg-[#F4F2ED] text-[#0D0D0C]/80 border border-[#0D0D0C]/08 font-mono"
+                    className="px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#EDF3F8] text-[#0A66C2] border border-[#0A66C2]/15 font-mono"
                   >
                     {t}
                   </span>
@@ -150,16 +150,16 @@ const ProjectModal = ({ project, onClose }) => {
             </div>
 
             {/* Action Buttons */}
-            <div className="flex flex-wrap gap-4 pt-4 border-t border-[#0D0D0C]/10">
+            <div className="flex flex-wrap gap-3 pt-4 border-t border-[#191919]/10">
               {project.liveUrl && (
                 <a
                   href={project.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-[#0D0D0C] hover:bg-[#0D0D0C]/90 text-[#FBF6EF] font-medium shadow-md transition-all text-sm"
+                  className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#0A66C2] hover:bg-[#004182] text-white font-semibold shadow-sm transition-colors text-sm"
                 >
                   <ExternalLink className="w-4 h-4" />
-                  Launch Live Demo
+                  Launch Live Website
                 </a>
               )}
               {project.githubUrl && (
@@ -167,7 +167,7 @@ const ProjectModal = ({ project, onClose }) => {
                   href={project.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-white hover:bg-[#0D0D0C]/05 text-[#0D0D0C] font-medium border border-[#0D0D0C]/15 transition-all text-sm"
+                  className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-white hover:bg-[#EDF3F8] text-[#0A66C2] font-semibold border border-[#0A66C2] transition-colors text-sm"
                 >
                   <Github className="w-4 h-4" />
                   View Source Code
